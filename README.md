@@ -1,6 +1,6 @@
 # MeetMind AI
 1. Install Node.js 22.13 or newer.
-2. In this folder run `npm start`, then open http://localhost:3000 in Chrome or Edge.
+2. In this folder run `npm start`, then open http://localhost:3001 in Chrome or Edge.
 3. For real AI: copy `.env.example` to `.env`, add your Anthropic API key, restart.
 
 Without a key the app runs in **demo mode**: it shows a fixed sample result, not an analysis of your text.
